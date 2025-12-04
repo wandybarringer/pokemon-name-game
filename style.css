@@ -1,0 +1,32 @@
+body {
+  background: lightblue;
+}
+
+header {
+  border: 1px solid black;
+  block-size: 15vh;
+}
+
+main {
+  inline-size: 70vw;
+  background: lightcoral;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  letter-spacing: 25%;
+}
+
+aside {
+  background: lightgreen;
+  inline-size: 30vw;
+}
+
+h2 {
+  font-size: 5rem;
+}
+
+.flex {
+  block-size: 60vh;
+  display: flex;
+}
